@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102a43">
+<title>FixConnect Ghana | Your problem. Our connection. A solution.</title>
+<meta name="description" content="A Ghanaian community for sharing everyday problems, recommendations and practical solutions.">
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--teal:#087f8c;--gold:#f4b942;--ink:#172b4d;--muted:#62748a;--bg:#f4f7fb;--white:#fff;--line:#e2e8f0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(125deg,#102a43,#1769aa);color:white;padding:18px 16px 42px}
+.wrap{max-width:980px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:850;font-size:20px;letter-spacing:-.4px}.brand span{color:var(--gold)}
+nav a{color:#eaf4ff;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{padding:38px 0 8px;max-width:680px}.eyebrow{color:#ffda82;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.05;margin:10px 0 14px;letter-spacing:-1.5px}
+.hero p{color:#e1efff;font-size:17px;max-width:590px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:12px;padding:12px 17px;font-weight:750;text-decoration:none;cursor:pointer;font-size:15px}
+.primary{background:var(--gold);color:#172b4d}.ghost{background:#ffffff18;color:white;border:1px solid #ffffff55}
+main{padding:24px 16px 50px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-44px;position:relative}
+.stat{background:white;border:1px solid var(--line);border-radius:15px;padding:14px;text-align:center;box-shadow:0 5px 18px #102a4310}
+.stat strong{display:block;font-size:18px;color:var(--blue)}.stat small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:24px}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px #102a4308}
+h2{font-size:22px;margin:0 0 5px;letter-spacing:-.4px}.sub{color:var(--muted);margin:0 0 18px;font-size:14px}
+label{display:block;font-weight:700;font-size:14px;margin:13px 0 6px}
+input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:105px;resize:vertical}input:focus,textarea:focus,select:focus{outline:3px solid #1769aa22;border-color:var(--blue)}
+.full{width:100%;margin-top:15px;background:var(--blue);color:white}
+.note{font-size:12px;color:var(--muted);margin:10px 0 0}
+.categories{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.chip{background:#eaf3fb;color:#17517c;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:750}
+.problem{border:1px solid var(--line);border-radius:13px;padding:14px;margin-top:11px}
+.problem h3{font-size:16px;margin:5px 0}.problem p{font-size:14px;color:var(--muted);margin:4px 0 10px}
+.tag{font-size:11px;color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:.7px}
+.smallbtn{border:0;background:#eaf3fb;color:#14517d;padding:8px 11px;border-radius:9px;font-weight:750;cursor:pointer}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.step{background:#f7fafc;border-radius:12px;padding:13px}.step b{display:block;margin-bottom:4px}.step span{font-size:13px;color:var(--muted)}
+footer{background:var(--navy);color:#dce8f4;padding:25px 16px;text-align:center;font-size:13px}
+footer strong{color:white}.disclaimer{font-size:12px;color:var(--muted);margin-top:16px}
+.toast{display:none;background:#e7f7ef;color:#17623a;padding:10px;border-radius:10px;margin-top:12px;font-size:13px}
+@media(max-width:720px){nav{display:none}.grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:11px 5px}.stat strong{font-size:16px}.how{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top"><div class="brand">FixConnect <span>Ghana</span> 🇬🇭</div>
+   <nav><a href="#how">How it works</a><a href="#problems">Explore</a><a href="#post">Post a problem</a></nav>
+  </div>
+  <section class="hero">
+   <div class="eyebrow">A community-powered solution hub</div>
+   <h1>Your problem.<br>Our connection.<br>A solution.</h1>
+   <p>Need a recommendation, a reliable service or help with an everyday challenge? Share what you need. Let's help one another find practical solutions across Ghana.</p>
+   <div class="actions"><a class="btn primary" href="#post">＋ Post a problem</a><a class="btn ghost" href="#problems">Explore examples</a></div>
+  </section>
+ </div>
+</header>
+<main class="wrap">
+ <section class="stats">
+  <div class="stat"><strong>Ask freely</strong><small>Share a challenge</small></div>
+  <div class="stat"><strong>Help locally</strong><small>Share useful advice</small></div>
+  <div class="stat"><strong>Connect safely</strong><small>Check before you pay</small></div>
+ </section>
+ <div class="grid">
+  <section class="card" id="post">
+   <h2>What problem can we help with?</h2>
+   <p class="sub">Tell us what you need. Your message will be sent to the FixConnect team on WhatsApp for review.</p>
+   <form id="problemForm">
+    <label for="name">Your name (or nickname)</label><input id="name" maxlength="50" placeholder="e.g. Ama" required>
+    <label for="area">Your area in Ghana</label><input id="area" maxlength="70" placeholder="e.g. Madina, Accra" required>
+    <label for="category">Choose a category</label>
+    <select id="category" required>
+     <option value="">Select a category</option><option>Home repairs</option><option>Jobs and skills</option><option>Products and shopping</option><option>Transport and vehicles</option><option>Education</option><option>Business recommendations</option><option>Health and wellbeing information</option><option>Other</option>
+    </select>
+    <label for="problem">Describe your problem</label><textarea id="problem" maxlength="1200" placeholder="What do you need help with? Please do not include passwords, bank details or private documents." required></textarea>
+    <label for="contact">How can we contact you? (optional)</label><input id="contact" maxlength="60" placeholder="WhatsApp number or email">
+    <button class="btn full" type="submit">Send problem to FixConnect on WhatsApp</button>
+    <div class="toast" id="toast" role="status">Your WhatsApp message is ready. Press Send in WhatsApp to submit it.</div>
+    <p class="note">Submitting does not guarantee a response or a solution. We review requests before sharing them publicly.</p>
+   </form>
+  </section>
+  <aside>
+   <section class="card">
+    <h2>What can you ask about?</h2><p class="sub">Start with everyday challenges and recommendations.</p>
+    <div class="categories"><span class="chip">Home repairs</span><span class="chip">Jobs</span><span class="chip">Affordable products</span><span class="chip">Mechanics</span><span class="chip">Learning</span><span class="chip">Local services</span><span class="chip">Small business</span></div>
+    <div style="background:#fff8e7;border:1px solid #f6dfaa;border-radius:12px;padding:13px;font-size:13px;color:#6c531c"><b>Stay safe</b><br>Never post passwords, bank PINs, Ghana Card numbers or private documents. Verify providers and agree on prices before paying.</div>
+   </section>
+   <section class="card" style="margin-top:16px" id="how">
+    <h2>How FixConnect works</h2>
+    <div class="how">
+     <div class="step"><b>1. Ask</b><span>Describe the problem and your area.</span></div>
+     <div class="step"><b>2. Connect</b><span>We review it and look for useful recommendations.</span></div>
+     <div class="step"><b>3. Resolve</b><span>Check the options and choose what works for you.</span></div>
+    </div>
+   </section>
+  </aside>
+ </div>
+ <section class="card" style="margin-top:20px" id="problems">
+  <h2>Example community questions</h2>
+  <p class="sub">These are sample posts to show visitors the kinds of questions they can submit. They are not real customer requests or verified recommendations.</p>
+  <article class="problem"><span class="tag">Home repairs · Sample</span><h3>Can anyone recommend a reliable plumber around Madina?</h3><p>Looking for someone who can inspect a leaking kitchen pipe and explain the cost before starting.</p><span class="chip">Accra</span></article>
+  <article class="problem"><span class="tag">Products · Sample</span><h3>Where can I compare prices for a good, affordable phone?</h3><p>I'd like suggestions on what to check before buying and how to avoid counterfeit devices.</p><span class="chip">Ghana</span></article>
+  <article class="problem"><span class="tag">Skills · Sample</span><h3>What free online skills can a beginner learn using a phone?</h3><p>Looking for practical learning resources and advice on getting started.</p><span class="chip">Ghana</span></article>
+ </section>
+ <p class="disclaimer">FixConnect Ghana is an independent community concept. It is not a government agency or an emergency service. For urgent danger or medical emergencies, contact the appropriate local emergency service.</p>
+</main>
+<footer><strong>FixConnect Ghana 🇬🇭</strong><br>Your problem. Our connection. A solution.<br><span>Community help starts with listening.</span></footer>
+<script>
+/* IMPORTANT: Replace this example with your WhatsApp number in international format.
+   Ghana example: 233XXXXXXXXX (omit the leading 0 and the + sign). */
+const FIXCONNECT_WHATSAPP = "233XXXXXXXXX";
+document.getElementById("problemForm").addEventListener("submit", function(e){
+ e.preventDefault();
+ const name=document.getElementById("name").value.trim();
+ const area=document.getElementById("area").value.trim();
+ const category=document.getElementById("category").value;
+ const problem=document.getElementById("problem").value.trim();
+ const contact=document.getElementById("contact").value.trim() || "Not provided";
+ const message=`NEW FIXCONNECT GHANA PROBLEM\nName: ${name}\nArea: ${area}\nCategory: ${category}\nProblem: ${problem}\nContact: ${contact}\n\nPlease review this request before publishing.`;
+ if(FIXCONNECT_WHATSAPP==="233XXXXXXXXX"){
+   document.getElementById("toast").style.display="block";
+   document.getElementById("toast").textContent="Website demo is ready. The owner must add their WhatsApp number in the website settings before submissions can be sent.";
+   return;
+ }
+ const url="https://wa.me/"+FIXCONNECT_WHATSAPP+"?text="+encodeURIComponent(message);
+ document.getElementById("toast").style.display="block";
+ document.getElementById("toast").textContent="WhatsApp is opening. Press Send there to submit your problem.";
+ window.open(url,"_blank");
+});
+</script>
+</body>
+</html>
