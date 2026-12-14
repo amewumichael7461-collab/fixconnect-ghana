@@ -1,0 +1,12 @@
+
+{
+  "name": "FixConnect Ghana",
+  "short_name": "FixConnect",
+  "description": "Connect with trusted local service providers across Ghana.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#10243a"
+}
