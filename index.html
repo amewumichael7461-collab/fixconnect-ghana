@@ -43,6 +43,16 @@ footer{background:var(--navy);color:#dce8f4;padding:28px 0;text-align:center;fon
 </style>
 </head>
 <body>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("FixConnect app is ready"))
+      .catch(error => console.error("App setup error:", error));
+  });
+}
+</script>
+ 
 <header>
  <div class="wrap">
   <div class="top">
